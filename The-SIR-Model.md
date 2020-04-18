@@ -1,4 +1,4 @@
-The SIR model is one of the simplest compartmental models in epidemiology.
+The **SIR model** is one of the simplest _compartmental models_ in epidemiology.
 In this model a population is made up of individuals which can be in one of three possible status (compartments): Susceptible, Infectious, Recovered. No other status are possible for an individual. From now on the compartments could also be referred to as S, I, and R respectively.
 
 The individuals of the population interact one another and in doing so they can change their status, according to these rules:
