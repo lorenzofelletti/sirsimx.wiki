@@ -1,6 +1,6 @@
 **Table Of Content**<br/>
-The Model:
+Model:
 * [The SIR Model](https://github.com/lorenzofelletti/sirsimx/wiki/The-SIR-Model)
 
-The Simulation:
-*
+Simulation:
+* [The Simulation](https://github.com/lorenzofelletti/sirsimx/wiki/The-Simulation)
