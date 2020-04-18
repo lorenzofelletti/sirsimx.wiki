@@ -1,0 +1,1 @@
+The simulation is based on the SIR model and has some settable parameters.
