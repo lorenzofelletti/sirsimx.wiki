@@ -4,4 +4,6 @@ The settable parameters are:
 * population size
 * infection probability
 * recovery time
-* speed.
+* speed (how fast the dots - simulating the people - are moving)
+* vaccination rate
+* vaccine effectiveness.
