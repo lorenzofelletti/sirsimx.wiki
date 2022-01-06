@@ -1,1 +1,1 @@
-[**Simulator Page**](https://lorenzofelletti.github.io/sirsimx/) 
+[**Go To Simulator**](https://lorenzofelletti.github.io/sirsimx/) 
